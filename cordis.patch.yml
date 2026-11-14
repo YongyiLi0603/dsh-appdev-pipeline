@@ -1,0 +1,9 @@
+# dsh-appdev-pipeline —— App 开发多 agent 流水线
+#
+# 这个图层做两件事：
+# 1. 给主 agent（MASTER）注入流水线纪律（角色拓扑/串行闸/反循环），
+# 2. 给 6 个子 agent 按会话名前缀注入对应人设卡。
+# 不依赖 soul-md，自包含，装完即用。
+- insert:
+    - id: dsh-appdev-pipeline
+      name: 'dsh-appdev-pipeline'

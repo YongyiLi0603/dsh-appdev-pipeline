@@ -1,0 +1,33 @@
+{
+  "name": "dsh-appdev-pipeline",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "App 开发多 agent 流水线：规划/产品/开发/审码/核验/记录官，串行闸 + 反循环计数器 + 人做无环终点",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cards.js",
+    "cordis.patch.yml",
+    "package.json",
+    "README.md"
+  ],
+  "dsh": {
+    "compatibility": {
+      "dsh": ">=0.2.0-rc.2 <0.3.0 || 0.2.1-rc.1 || 0.2.1-rc.2 || 0.2.1-rc.3 || 0.2.1-rc.4 || 0.2.1-rc.5",
+      "node": ">=20.18",
+      "profiles": [
+        "web"
+      ]
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*"
+  }
+}
